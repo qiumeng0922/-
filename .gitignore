@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+app/.git/
+__pycache__/
+*.pyc
+*.tar
+*.log

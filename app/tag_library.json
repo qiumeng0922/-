@@ -1,0 +1,1769 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "干部评价标签库 (Personnel Evaluation Tag Library)",
+    "last_updated": "2025-09-23",
+    "total_dimensions": 4,
+    "encoding": "UTF-8",
+    "author": "Smart Selection System",
+    "total_tags": 291
+  },
+  "dimensions": {
+    "政治表现": {
+      "description": "政治立场、政治觉悟、政治能力等方面",
+      "english_name": "Political Performance",
+      "target_count": 4,
+      "weight": 1.0,
+      "tags": [
+        {
+          "tag": "具有战略思维",
+          "weight": 1.0,
+          "aliases": [
+            "战略眼光",
+            "战略视野",
+            "战略思维强"
+          ]
+        },
+        {
+          "tag": "大局观强",
+          "weight": 1.0,
+          "aliases": [
+            "全局意识",
+            "整体观念",
+            "胸怀全局"
+          ]
+        },
+        {
+          "tag": "政策理解把握到位",
+          "weight": 1.0,
+          "aliases": [
+            "政策理解透彻",
+            "政策水平高"
+          ]
+        },
+        {
+          "tag": "原则性强",
+          "weight": 1.0,
+          "aliases": [
+            "坚持原则",
+            "立场坚定"
+          ]
+        },
+        {
+          "tag": "考虑问题有前瞻性",
+          "weight": 1.0,
+          "aliases": [
+            "前瞻思维",
+            "超前意识"
+          ]
+        },
+        {
+          "tag": "敢于担当",
+          "weight": 1.0,
+          "aliases": [
+            "勇于担当",
+            "责任担当强"
+          ]
+        },
+        {
+          "tag": "要求严格",
+          "weight": 1.0,
+          "aliases": [
+            "严格要求",
+            "标准高"
+          ]
+        },
+        {
+          "tag": "政策理解透彻",
+          "weight": 1.0,
+          "aliases": [
+            "政策水平高",
+            "理论扎实"
+          ]
+        },
+        {
+          "tag": "政治素养高",
+          "weight": 1.0,
+          "aliases": [
+            "政治觉悟高",
+            "党性修养好"
+          ]
+        },
+        {
+          "tag": "带动团队学习",
+          "weight": 1.0,
+          "aliases": [
+            "引领学习",
+            "学习带头人"
+          ]
+        },
+        {
+          "tag": "不忘初心",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "与时俱进",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "两个维护坚决",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "临危受命",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "五湖四海",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "作风清廉",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "依法执政能力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "促进共同富裕",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "信念牢固",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "党性修养好",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "力挽狂澜",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "勤政有为",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "听党指挥",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "四个意识牢固",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "四个自信坚定",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "坚持以人民为中心",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "基层导向鲜明",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "实事求是",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "家风优良",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "对党忠诚",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "廉洁自律",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "形象正派",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "德能勤绩廉表现突出",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "战略思维",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "战略眼光远大",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "批评与自我批评到位",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "推动高质量发展",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "攻坚克难能力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政令畅通",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治坚定",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治执行力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治敏锐性强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治文化健康",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治智慧高超",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治清醒",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治生态优良",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治经验丰富",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政治辨别力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "政策水平高",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "方向正确",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "核心意识强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "检查督查到位",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "民主决策意识强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "民主集中制执行好",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "永葆本色",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "牢记使命",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "理论学习深入",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "理论扎实",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "目标导向明确",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "看齐意识强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "科学决策能力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "立场鲜明",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "纪律严明",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "结果导向显著",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "绝对可靠",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "维护团结",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "胸怀全局",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "自我革命精神强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "落实有力",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "行为规范",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "规矩意识强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "调查研究深入",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "责任担当强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "贯彻大政方针坚决",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "贯彻新发展理念",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "赤胆忠心",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "选人用人公道正派",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "遵纪守法",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "问责问效严格",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "问题导向突出",
+          "weight": 1.0,
+          "aliases": []
+        }
+      ]
+    },
+    "作风特点": {
+      "description": "工作作风、行为方式、态度特征等方面",
+      "english_name": "Work Style",
+      "target_count": 8,
+      "weight": 1.0,
+      "tags": [
+        {
+          "tag": "工作认真负责",
+          "weight": 1.0,
+          "aliases": [
+            "认真负责",
+            "负责任",
+            "尽职尽责"
+          ]
+        },
+        {
+          "tag": "勤勉敬业",
+          "weight": 1.0,
+          "aliases": [
+            "敬业精神",
+            "勤勉工作"
+          ]
+        },
+        {
+          "tag": "工作积极主动",
+          "weight": 1.0,
+          "aliases": [
+            "积极主动",
+            "主动性强"
+          ]
+        },
+        {
+          "tag": "踏实肯干",
+          "weight": 1.0,
+          "aliases": [
+            "实干精神",
+            "踏实务实"
+          ]
+        },
+        {
+          "tag": "作风务实",
+          "weight": 1.0,
+          "aliases": [
+            "求真务实",
+            "务实作风"
+          ]
+        },
+        {
+          "tag": "严谨细致",
+          "weight": 1.0,
+          "aliases": [
+            "一丝不苟",
+            "精益求精"
+          ]
+        },
+        {
+          "tag": "雷厉风行",
+          "weight": 1.0,
+          "aliases": [
+            "立说立行",
+            "行动迅速"
+          ]
+        },
+        {
+          "tag": "敢抓敢管",
+          "weight": 1.0,
+          "aliases": [
+            "敢于管理",
+            "严格管理"
+          ]
+        },
+        {
+          "tag": "作风硬朗",
+          "weight": 1.0,
+          "aliases": [
+            "作风强硬",
+            "坚定有力"
+          ]
+        },
+        {
+          "tag": "有韧劲",
+          "weight": 1.0,
+          "aliases": [
+            "坚韧不拔",
+            "持之以恒"
+          ]
+        },
+        {
+          "tag": "工作接地气",
+          "weight": 1.0,
+          "aliases": [
+            "贴近实际",
+            "联系群众"
+          ]
+        },
+        {
+          "tag": "执行力强",
+          "weight": 1.0,
+          "aliases": [
+            "执行有力",
+            "落实到位"
+          ]
+        },
+        {
+          "tag": "亲力亲为",
+          "weight": 1.0,
+          "aliases": [
+            "身体力行",
+            "以身作则"
+          ]
+        },
+        {
+          "tag": "团结协作",
+          "weight": 1.0,
+          "aliases": [
+            "团队精神",
+            "协作能力强"
+          ]
+        },
+        {
+          "tag": "关心关爱员工",
+          "weight": 1.0,
+          "aliases": [
+            "爱护下属",
+            "人文关怀"
+          ]
+        },
+        {
+          "tag": "群众口碑好",
+          "weight": 1.0,
+          "aliases": [
+            "声誉良好",
+            "评价很高"
+          ]
+        },
+        {
+          "tag": "善于听取不同意见",
+          "weight": 1.0,
+          "aliases": [
+            "虚心纳谏",
+            "善于倾听"
+          ]
+        },
+        {
+          "tag": "与同事相处融洽",
+          "weight": 1.0,
+          "aliases": [
+            "人际关系好",
+            "团结同事"
+          ]
+        },
+        {
+          "tag": "责任心强",
+          "weight": 1.0,
+          "aliases": [
+            "责任感强",
+            "有担当"
+          ]
+        },
+        {
+          "tag": "积极肯干",
+          "weight": 1.0,
+          "aliases": [
+            "干劲足",
+            "积极向上"
+          ]
+        },
+        {
+          "tag": "吃苦耐劳",
+          "weight": 1.0,
+          "aliases": [
+            "能吃苦",
+            "耐劳苦"
+          ]
+        },
+        {
+          "tag": "统筹协调能力好",
+          "weight": 1.0,
+          "aliases": [
+            "统筹能力强",
+            "协调有方"
+          ]
+        },
+        {
+          "tag": "团队管理能力佳",
+          "weight": 1.0,
+          "aliases": [
+            "管理能力强",
+            "带队能力好"
+          ]
+        },
+        {
+          "tag": "文字功底扎实",
+          "weight": 1.0,
+          "aliases": [
+            "文字能力强",
+            "写作水平高"
+          ]
+        },
+        {
+          "tag": "沟通协调能力强",
+          "weight": 1.0,
+          "aliases": [
+            "沟通能力强",
+            "协调能力强"
+          ]
+        },
+        {
+          "tag": "高效完成任务",
+          "weight": 1.0,
+          "aliases": [
+            "效率高",
+            "完成质量好"
+          ]
+        },
+        {
+          "tag": "一抓到底",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "不骄不躁",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "互相支持",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "以身作则",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "任劳任怨",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "优化服务",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "体察民情",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "光明磊落",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "克己奉公",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "公道正派",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "减轻基层负担",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "刚正不阿",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "勤俭节约",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "只争朝夕",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "同心同德",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "和蔼可亲",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "善于作为",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "善于沟通",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "善作善成",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "团队精神强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "坚韧不拔",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "埋头苦干",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "奋发有为",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "尊重他人",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "平易近人",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "心系群众",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "持之以恒",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "排忧解难",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "提高效能",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "效率优先",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "敢于批评",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "敢于负责",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "服务基层",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "民主平等",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "求真务实",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "淡泊名利",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "深入基层",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "清正廉洁",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "珍惜民力",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "甘于奉献",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "真抓实干",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "知错即改",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "积极主动",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "立说立行",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "精文减会",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "精益求精",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "耐心细致",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "联系群众",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "胸怀坦荡",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "脚踏实地",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "艰苦奋斗",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "表里如一",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "言行一致",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "认真负责",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "谦虚谨慎",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "迎难而上",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "锲而不舍",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "闻过则喜",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "集中民智",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "集思广益",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "顾全大局",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "马上就办",
+          "weight": 1.0,
+          "aliases": []
+        }
+      ]
+    },
+    "个性特点": {
+      "description": "性格特征、个人特质、行为风格等方面",
+      "english_name": "Personality Traits",
+      "target_count": 4,
+      "weight": 1.0,
+      "tags": [
+        {
+          "tag": "性格开朗",
+          "weight": 1.0,
+          "aliases": [
+            "开朗外向",
+            "乐观开朗"
+          ]
+        },
+        {
+          "tag": "性格内敛",
+          "weight": 1.0,
+          "aliases": [
+            "内向稳重",
+            "低调内敛"
+          ]
+        },
+        {
+          "tag": "性格温和",
+          "weight": 1.0,
+          "aliases": [
+            "温和敦厚",
+            "性情温和"
+          ]
+        },
+        {
+          "tag": "为人正直",
+          "weight": 1.0,
+          "aliases": [
+            "正直诚实",
+            "品行端正"
+          ]
+        },
+        {
+          "tag": "坦诚直率",
+          "weight": 1.0,
+          "aliases": [
+            "直率真诚",
+            "坦诚相待"
+          ]
+        },
+        {
+          "tag": "待人随和",
+          "weight": 1.0,
+          "aliases": [
+            "平易近人",
+            "和蔼可亲"
+          ]
+        },
+        {
+          "tag": "谦虚低调",
+          "weight": 1.0,
+          "aliases": [
+            "谦逊内敛",
+            "低调做人"
+          ]
+        },
+        {
+          "tag": "亲和力强",
+          "weight": 1.0,
+          "aliases": [
+            "亲切友善",
+            "容易接近"
+          ]
+        },
+        {
+          "tag": "处事沉稳",
+          "weight": 1.0,
+          "aliases": [
+            "沉着冷静",
+            "稳重可靠"
+          ]
+        },
+        {
+          "tag": "处事果断",
+          "weight": 1.0,
+          "aliases": [
+            "决断力强",
+            "当机立断"
+          ]
+        },
+        {
+          "tag": "性格沉稳",
+          "weight": 1.0,
+          "aliases": [
+            "沉稳内敛",
+            "稳重踏实"
+          ]
+        },
+        {
+          "tag": "偏内向",
+          "weight": 1.0,
+          "aliases": [
+            "内向型",
+            "不善表达"
+          ]
+        },
+        {
+          "tag": "关心他人",
+          "weight": 1.0,
+          "aliases": [
+            "关爱他人",
+            "有同情心"
+          ]
+        },
+        {
+          "tag": "一丝不苟",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "不事张扬",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "与人为善",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "低调务实",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "充满激情",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "兴趣广泛",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "冷静理智",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "古道热肠",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "善于协调",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "处变不惊",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "学习力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "富有魅力",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "幽默风趣",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "当机立断",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "待人诚恳",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "心胸开阔",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "思维缜密",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "急公好义",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "意志坚定",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "敢作敢为",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "果断干脆",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "沉着稳重",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "沟通力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "温和敦厚",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "灵活变通",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "爱憎分明",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "目标明确",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "积极乐观",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "稳健持重",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "细致入微",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "耿介正直",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "行动力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "观察入微",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "谦和内敛",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "豁达开朗",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "适应性强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "重情重义",
+          "weight": 1.0,
+          "aliases": []
+        }
+      ]
+    },
+    "品质特点": {
+      "description": "能力素质、专业技能、综合素养等方面",
+      "english_name": "Quality Characteristics",
+      "target_count": 8,
+      "weight": 1.0,
+      "tags": [
+        {
+          "tag": "工作思路清晰",
+          "weight": 1.0,
+          "aliases": [
+            "思路明确",
+            "逻辑清晰"
+          ]
+        },
+        {
+          "tag": "思维敏捷",
+          "weight": 1.0,
+          "aliases": [
+            "反应敏捷",
+            "思路敏捷"
+          ]
+        },
+        {
+          "tag": "视野开阔",
+          "weight": 1.0,
+          "aliases": [
+            "眼界宽广",
+            "见识广博"
+          ]
+        },
+        {
+          "tag": "创新意识好",
+          "weight": 1.0,
+          "aliases": [
+            "创新能力强",
+            "善于创新"
+          ]
+        },
+        {
+          "tag": "系统思维好",
+          "weight": 1.0,
+          "aliases": [
+            "系统思维强",
+            "统筹思维"
+          ]
+        },
+        {
+          "tag": "考虑问题周全",
+          "weight": 1.0,
+          "aliases": [
+            "思虑周密",
+            "全面考虑"
+          ]
+        },
+        {
+          "tag": "能够换位思考",
+          "weight": 1.0,
+          "aliases": [
+            "同理心强",
+            "善解人意"
+          ]
+        },
+        {
+          "tag": "统筹协调能力强",
+          "weight": 1.0,
+          "aliases": [
+            "统筹能力强",
+            "协调有方"
+          ]
+        },
+        {
+          "tag": "沟通协调能力强",
+          "weight": 1.0,
+          "aliases": [
+            "沟通能力强",
+            "协调能力强"
+          ]
+        },
+        {
+          "tag": "抓工作有方法",
+          "weight": 1.0,
+          "aliases": [
+            "工作方法好",
+            "善于抓重点"
+          ]
+        },
+        {
+          "tag": "善于抓重点",
+          "weight": 1.0,
+          "aliases": [
+            "抓住要害",
+            "重点突出"
+          ]
+        },
+        {
+          "tag": "敢于攻坚克难",
+          "weight": 1.0,
+          "aliases": [
+            "攻坚能力强",
+            "克难制胜"
+          ]
+        },
+        {
+          "tag": "能够驾驭复杂局面",
+          "weight": 1.0,
+          "aliases": [
+            "驾驭能力强",
+            "应变能力强"
+          ]
+        },
+        {
+          "tag": "能够妥善处理各方关系",
+          "weight": 1.0,
+          "aliases": [
+            "关系处理能力强",
+            "平衡各方"
+          ]
+        },
+        {
+          "tag": "带队伍能力强",
+          "weight": 1.0,
+          "aliases": [
+            "团队领导力强",
+            "带头作用好"
+          ]
+        },
+        {
+          "tag": "对下属指导到位",
+          "weight": 1.0,
+          "aliases": [
+            "指导能力强",
+            "培养下属"
+          ]
+        },
+        {
+          "tag": "服务意识好",
+          "weight": 1.0,
+          "aliases": [
+            "服务意识强",
+            "为民服务"
+          ]
+        },
+        {
+          "tag": "经历多岗位锻炼",
+          "weight": 1.0,
+          "aliases": [
+            "经验丰富",
+            "阅历深厚"
+          ]
+        },
+        {
+          "tag": "学习能力强",
+          "weight": 1.0,
+          "aliases": [
+            "善于学习",
+            "学习主动"
+          ]
+        },
+        {
+          "tag": "适应能力强",
+          "weight": 1.0,
+          "aliases": [
+            "适应性好",
+            "灵活应变"
+          ]
+        },
+        {
+          "tag": "专业基础扎实",
+          "weight": 1.0,
+          "aliases": [
+            "基础牢固",
+            "专业功底深"
+          ]
+        },
+        {
+          "tag": "业务能力强",
+          "weight": 1.0,
+          "aliases": [
+            "业务精通",
+            "业务过硬"
+          ]
+        },
+        {
+          "tag": "专业技术水平高",
+          "weight": 1.0,
+          "aliases": [
+            "技术精湛",
+            "专业水准高"
+          ]
+        },
+        {
+          "tag": "管理经验丰富",
+          "weight": 1.0,
+          "aliases": [
+            "管理能力强",
+            "管理水平高"
+          ]
+        },
+        {
+          "tag": "熟悉基层情况",
+          "weight": 1.0,
+          "aliases": [
+            "了解基层",
+            "基层经验丰富"
+          ]
+        },
+        {
+          "tag": "文字表达能力好",
+          "weight": 1.0,
+          "aliases": [
+            "文字功底强",
+            "写作能力强"
+          ]
+        },
+        {
+          "tag": "语言表达能力好",
+          "weight": 1.0,
+          "aliases": [
+            "口才好",
+            "表达清晰"
+          ]
+        },
+        {
+          "tag": "英语水平高",
+          "weight": 1.0,
+          "aliases": [
+            "英语能力强",
+            "外语水平好"
+          ]
+        },
+        {
+          "tag": "廉洁自律",
+          "weight": 1.0,
+          "aliases": [
+            "清正廉洁",
+            "自律严格"
+          ]
+        },
+        {
+          "tag": "为人正派",
+          "weight": 1.0,
+          "aliases": [
+            "品行端正",
+            "正直可靠"
+          ]
+        },
+        {
+          "tag": "群众口碑好",
+          "weight": 1.0,
+          "aliases": [
+            "群众认可",
+            "声誉良好"
+          ]
+        },
+        {
+          "tag": "严格要求自己",
+          "weight": 1.0,
+          "aliases": [
+            "自我要求高",
+            "严于律己"
+          ]
+        },
+        {
+          "tag": "关心下属",
+          "weight": 1.0,
+          "aliases": [
+            "爱护员工",
+            "关爱团队"
+          ]
+        },
+        {
+          "tag": "善于柔性管理",
+          "weight": 1.0,
+          "aliases": [
+            "管理灵活",
+            "人性化管理"
+          ]
+        },
+        {
+          "tag": "能吃苦",
+          "weight": 1.0,
+          "aliases": [
+            "吃苦耐劳",
+            "不怕困难"
+          ]
+        },
+        {
+          "tag": "学习主动",
+          "weight": 1.0,
+          "aliases": [
+            "主动学习",
+            "学习积极"
+          ]
+        },
+        {
+          "tag": "专业素养高",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "业务精湛",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "乐于助人",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "以德为先",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "值得信赖",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "公道正派",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "决策科学",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "创新思维活跃",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "判断准确",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "勇于牺牲",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "历史责任感强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "善良仁爱",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "团队精神好",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "堪当重任",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "奉献精神足",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "家国情怀深厚",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "宽厚待人",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "工匠精神突出",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "应急处突能力突出",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "德才兼备",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "忠诚老实",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "成熟稳重",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "战略思维强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "无私奉献",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "时代使命感强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "本领过硬",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "求实精神强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "法治精神强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "爱岗敬业",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "知识渊博",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "科学精神强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "群众工作能力强",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "诚实守信",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "谋划周密",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "逻辑清晰",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "顾全大局",
+          "weight": 1.0,
+          "aliases": []
+        },
+        {
+          "tag": "驾驭复杂局面能力强",
+          "weight": 1.0,
+          "aliases": []
+        }
+      ]
+    }
+  },
+  "settings": {
+    "similarity_threshold": 0.3,
+    "enable_ai_generation": true,
+    "ai_generation_threshold": 0.5,
+    "default_weights": {
+      "政治表现": 1.0,
+      "作风特点": 1.0,
+      "个性特点": 1.0,
+      "品质特点": 1.0
+    }
+  }
+}
