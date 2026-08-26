@@ -1,0 +1,39 @@
+services:
+  gmphr-integrated-service:
+    # Build current directory image
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: gmphr-integrated-service:local-prod-sim
+    container_name: gmphr-integrated-service-local-prod-sim
+
+    ports:
+      - "5000:5000"
+
+    # Override Dockerfile default CMD ("sleep infinity")
+    command: ["python", "integrated_service.py"]
+
+    environment:
+      # Core runtime
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      API_PORT: "5000"
+
+      # Local production simulation: CPU thread limits
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      NUMEXPR_NUM_THREADS: "1"
+      TOKENIZERS_PARALLELISM: "false"
+
+      # Keep these aligned with your environment if needed
+      LLM_BASE_URL: "http://10.10.65.104:5030"
+      LLM_APP_ID: "1001300033"
+      # LLM_APP_SECRET: "<your-secret>"
+      # LLM_REL_APP_ID: "<your-rel-app-id>"
+
+    # For Docker Compose (non-swarm), cpus/mem_limit are commonly effective
+    cpus: ${LOCAL_SIM_CPUS:-1.0}
+    mem_limit: ${LOCAL_SIM_MEM_LIMIT:-4g}
+
+    restart: unless-stopped
